@@ -1,0 +1,38 @@
+/* ============================================================
+   RCM RAFAELA — Design Tokens (identidad visual del Instagram)
+   Importar en app/globals.css. Consumido por Tailwind vía
+   tailwind.config -> theme.extend.colors usando var(--...).
+   ============================================================ */
+:root {
+  /* Marca */
+  --rcm-magenta:      #EC008C;   /* color principal de marca */
+  --rcm-magenta-soft: #F43BB4;   /* rosa marca / hovers */
+  --rcm-magenta-glow: rgba(236, 0, 140, 0.45);
+
+  /* Fondos premium tipo local físico */
+  --rcm-black:    #080A0F;       /* fondo principal */
+  --rcm-graphite: #15171D;       /* secciones */
+  --rcm-card:     #1F222A;       /* cards de producto */
+
+  /* Texto */
+  --rcm-white:        #FFFFFF;
+  --rcm-text-muted:   #B6B6B6;
+
+  /* Estados */
+  --rcm-urgencia:  #FF2B2B;      /* stock bajo */
+  --rcm-whatsapp:  #25D366;
+
+  /* Tipografía */
+  --font-display: 'Montserrat', 'Poppins', system-ui, sans-serif; /* títulos ExtraBold */
+  --font-body:    'Inter', 'Poppins', system-ui, sans-serif;
+
+  /* Radios y sombras */
+  --radius-card: 18px;
+  --shadow-glow: 0 0 24px var(--rcm-magenta-glow);
+}
+
+/* Utilidad de glow magenta reutilizable */
+.rcm-glow { box-shadow: var(--shadow-glow); }
+
+/* Palabra resaltada estilo placa de Instagram */
+.rcm-highlight { color: var(--rcm-magenta); font-weight: 800; }
